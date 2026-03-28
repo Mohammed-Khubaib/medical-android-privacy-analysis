@@ -1,0 +1,184 @@
+[
+  {
+    "app_name": "MacroFactor",
+    "package_name": "com.sbs.diet",
+    "version": "5.7.5",
+    "min_sdk": "26",
+    "target_sdk": "36",
+    "security_score": null,
+    "total_permissions": 29,
+    "dangerous_permissions": [
+      "CAMERA",
+      "RECORD_AUDIO",
+      "WRITE_EXTERNAL_STORAGE",
+      "READ_EXTERNAL_STORAGE",
+      "USE_BIOMETRIC",
+      "USE_FINGERPRINT"
+    ],
+    "trackers": [
+      "Google CrashLytics",
+      "Google Firebase Analytics"
+    ],
+    "tracker_count": 2,
+    "hardcoded_secrets": 33,
+    "cleartext_http": false,
+    "exported_activities": 0,
+    "exported_services": 0,
+    "exported_receivers": 0,
+    "high_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "network_findings": [],
+    "top_secrets": [
+      "\"android.credentials.TYPE_PASSWORD_CREDENTIAL\" : \"Password\"",
+      "\"androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL\" : \"Passkey\"",
+      "\"com.google.firebase.crashlytics.mapping_file_id\" : \"000000000000000000000000000",
+      "\"google_api_key\" : \"AIzaSyDXXn2OUEq8XI8TpRL7ae38pMAOyR7FCec\"",
+      "\"google_crash_reporting_api_key\" : \"AIzaSyDXXn2OUEq8XI8TpRL7ae38pMAOyR7FCec\""
+    ]
+  },
+  {
+    "app_name": "Ada",
+    "package_name": "com.ada.app",
+    "version": "4.0.9",
+    "min_sdk": "24",
+    "target_sdk": "35",
+    "security_score": null,
+    "total_permissions": 28,
+    "dangerous_permissions": [
+      "USE_BIOMETRIC",
+      "USE_FINGERPRINT",
+      "WRITE_EXTERNAL_STORAGE"
+    ],
+    "trackers": [
+      "Adjust",
+      "Google Firebase Analytics",
+      "Sentry"
+    ],
+    "tracker_count": 3,
+    "hardcoded_secrets": 10,
+    "cleartext_http": false,
+    "exported_activities": 0,
+    "exported_services": 0,
+    "exported_receivers": 0,
+    "high_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "network_findings": [],
+    "top_secrets": [
+      "\"com_braze_api_key\" : \"23587f54-41c2-4d29-88c8-ca306abd13c3\"",
+      "\"com_braze_firebase_cloud_messaging_sender_id\" : \"662568568184\"",
+      "\"com_braze_image_is_read_tag_key\" : \"com_appboy_image_is_read_tag_key\"",
+      "\"com_braze_image_lru_cache_image_url_key\" : \"com_braze_image_lru_cache_image_url",
+      "\"com_braze_image_resize_tag_key\" : \"com_appboy_image_resize_tag_key\""
+    ]
+  },
+  {
+    "app_name": "Dr. Pills",
+    "package_name": "com.devsoldiers.calendar.pills.limit",
+    "version": "2.4.2",
+    "min_sdk": "23",
+    "target_sdk": "35",
+    "security_score": null,
+    "total_permissions": 18,
+    "dangerous_permissions": [],
+    "trackers": [
+      "Google AdMob",
+      "Google Firebase Analytics"
+    ],
+    "tracker_count": 2,
+    "hardcoded_secrets": 66,
+    "cleartext_http": false,
+    "exported_activities": 0,
+    "exported_services": 0,
+    "exported_receivers": 0,
+    "high_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "network_findings": [],
+    "top_secrets": [
+      "\"firebase_database_url\" : \"https://vesta-a5d40.firebaseio.com\"",
+      "\"google_api_key\" : \"AIzaSyD88MiBTmAWjklfWyAJA9AeqjIQxpdLhfw\"",
+      "\"google_crash_reporting_api_key\" : \"AIzaSyD88MiBTmAWjklfWyAJA9AeqjIQxpdLhfw\"",
+      "bae8e37fc83441b16034566b",
+      "MzsWIz4gfLj0a3R+qdHFnq4+xme2LarFguHCIutZgqcm6GnV+OetVQKtggSwCSnr"
+    ]
+  },
+  {
+    "app_name": "WebMD",
+    "package_name": "com.webmd.android",
+    "version": "11.31.0.12909270",
+    "min_sdk": "28",
+    "target_sdk": "35",
+    "security_score": null,
+    "total_permissions": 22,
+    "dangerous_permissions": [
+      "CAMERA",
+      "ACCESS_COARSE_LOCATION",
+      "WRITE_EXTERNAL_STORAGE",
+      "READ_EXTERNAL_STORAGE"
+    ],
+    "trackers": [
+      "ComScore",
+      "Demdex",
+      "Facebook Ads",
+      "Google AdMob",
+      "Google CrashLytics",
+      "Google Firebase Analytics"
+    ],
+    "tracker_count": 6,
+    "hardcoded_secrets": 2452,
+    "cleartext_http": false,
+    "exported_activities": 0,
+    "exported_services": 0,
+    "exported_receivers": 0,
+    "high_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "network_findings": [],
+    "top_secrets": [
+      "\"com.google.firebase.crashlytics.mapping_file_id\" : \"000000000000000000000000000",
+      "\"com_appboy_api_key\" : \"56ef67a5-3953-4f0c-bd67-f7639c5239e9\"",
+      "\"com_appboy_firebase_cloud_messaging_sender_id\" : \"819612347250\"",
+      "\"file_provider_authority_commons\" : \"com.webmd.commons.fileprovider\"",
+      "\"file_provider_authority_reminders\" : \"com.webmd.wbmdrxreminders.fileprovider\""
+    ]
+  },
+  {
+    "app_name": "mySugr",
+    "package_name": "com.mysugr.android.companion",
+    "version": "3.144.0",
+    "min_sdk": "30",
+    "target_sdk": "36",
+    "security_score": null,
+    "total_permissions": 26,
+    "dangerous_permissions": [
+      "ACTIVITY_RECOGNITION",
+      "ACCESS_COARSE_LOCATION",
+      "ACCESS_FINE_LOCATION",
+      "USE_BIOMETRIC",
+      "USE_FINGERPRINT"
+    ],
+    "trackers": [
+      "Countly",
+      "Google CrashLytics"
+    ],
+    "tracker_count": 2,
+    "hardcoded_secrets": 283,
+    "cleartext_http": false,
+    "exported_activities": 0,
+    "exported_services": 0,
+    "exported_receivers": 0,
+    "high_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "network_findings": [],
+    "top_secrets": [
+      "\"ServiceIntegration_Login_Password\" : \"Password\"",
+      "\"ServiceIntegration_Login_Username\" : \"Username\"",
+      "\"com.google.firebase.crashlytics.mapping_file_id\" : \"ae1c62a91a4e4ef8b4c84b6140f",
+      "\"com_braze_image_is_read_tag_key\" : \"com_appboy_image_is_read_tag_key\"",
+      "\"com_braze_image_lru_cache_image_url_key\" : \"com_braze_image_lru_cache_image_url"
+    ]
+  }
+]

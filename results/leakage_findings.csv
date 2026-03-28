@@ -1,0 +1,6 @@
+App Name,Package,Version,Min SDK,Target SDK,CVSS Score,Total Permissions,Sensitive Permissions Count,Sensitive Permissions,Tracker Count,Trackers,Hardcoded Secrets,Cleartext HTTP,Exported Activities,Exported Services,Exported Receivers,High Issues,Warning Issues,Info Issues
+MacroFactor,com.sbs.diet,5.7.5,26,36,,29,6,CAMERA | RECORD_AUDIO | WRITE_EXTERNAL_STORAGE | READ_EXTERNAL_STORAGE | USE_BIOMETRIC | USE_FINGERPRINT,2,Google CrashLytics | Google Firebase Analytics,33,False,0,0,0,0,0,0
+Ada,com.ada.app,4.0.9,24,35,,28,3,USE_BIOMETRIC | USE_FINGERPRINT | WRITE_EXTERNAL_STORAGE,3,Adjust | Google Firebase Analytics | Sentry,10,False,0,0,0,0,0,0
+Dr. Pills,com.devsoldiers.calendar.pills.limit,2.4.2,23,35,,18,0,,2,Google AdMob | Google Firebase Analytics,66,False,0,0,0,0,0,0
+WebMD,com.webmd.android,11.31.0.12909270,28,35,,22,4,CAMERA | ACCESS_COARSE_LOCATION | WRITE_EXTERNAL_STORAGE | READ_EXTERNAL_STORAGE,6,ComScore | Demdex | Facebook Ads | Google AdMob | Google CrashLytics | Google Firebase Analytics,2452,False,0,0,0,0,0,0
+mySugr,com.mysugr.android.companion,3.144.0,30,36,,26,5,ACTIVITY_RECOGNITION | ACCESS_COARSE_LOCATION | ACCESS_FINE_LOCATION | USE_BIOMETRIC | USE_FINGERPRINT,2,Countly | Google CrashLytics,283,False,0,0,0,0,0,0

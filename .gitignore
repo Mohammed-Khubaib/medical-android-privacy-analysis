@@ -13,3 +13,7 @@ uv.lock
 mobsf_data/
 
 reports/
+
+apks/
+*.xapk
+*.apk
